@@ -1,8 +1,8 @@
 <?php
 
-namespace View;
+namespace Views;
 
-use DataBase\Models\Vehiculo;
+use Models\Vehiculo;
 
 class VistaVehiculo
 {

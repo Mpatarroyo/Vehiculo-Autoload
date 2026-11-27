@@ -1,8 +1,8 @@
 <?php
 
 require __DIR__ . "/vendor/autoload.php";
-use View\VistaVehiculo;
-use App\Controller\VehiculoController;
+use Views\VistaVehiculo;
+use Controllers\VehiculoController;
 
 
 $vista= new VistaVehiculo();
